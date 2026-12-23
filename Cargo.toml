@@ -6,4 +6,4 @@ edition = "2024"
 [dependencies]
 
 [workspace]
-members = ["Module2_FunctionBasics_and_after"]
+members = ["Module2_FunctionBasics_and_after", "Module3_UsingStructsTypesAndEnums", "Module3_UsingStructsTypesAndEnums"]

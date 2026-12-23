@@ -7,5 +7,9 @@ name = "Module2_FunctionBasics_and_after"
 version = "0.1.0"
 
 [[package]]
+name = "Module3_UsingStructsTypesAndEnums"
+version = "0.1.0"
+
+[[package]]
 name = "rust-fundamentals"
 version = "0.1.0"
