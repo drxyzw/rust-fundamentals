@@ -1,22 +1,29 @@
-use std::arch::x86_64::_MM_FROUND_TO_POS_INF;
-
-struct User {
-    username: String,
-    email: String,
-    uri: String,
-    active: bool,
-}
-
-struct Point(i32, i32, i32);
-
 fn main () {
-    let username = String::from("johndoe");
-    let email = String::from("john@example.com");
-    let uri = String::from("https://example.com");
-    let active = true;
+    use std::collections::HashMap;
 
-    let user = User {username, email, uri, active};
+    let field_name = String::from("Favorite color");
+    let field_value = String::from("Blue");
 
-    let my_point =Point(10, 20, 30);
-    println!("points: {}", my_point.0);
+    let mut map = HashMap::new();
+    map.insert(field_name, field_value);
+    println!("{:?}", map);
+    // println!("{:?}", field_name); // error because the owner of field_name is now 'map'
+
+    //----------------
+    let mut scores = HashMap::new();
+    scores.insert(String::from("Blue"), 14);
+
+    scores.entry(String::from("Yellow")).or_insert(50);
+    scores.entry(String::from("Blue")).or_insert(50);
+
+    println!("{:?}", scores);
+
+    //----------------
+    let text = "Hello world wonderful world";
+    let mut map_word = HashMap::new();
+    for word in text.split_whitespace() {
+        let count = map_word.entry(word).or_insert(0);
+        *count += 1;
+    }
+    println!("{map_word:?}");
 }
