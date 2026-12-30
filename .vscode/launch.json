@@ -1,0 +1,155 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug executable 'Module2_FunctionBasics_and_after'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=Module2_FunctionBasics_and_after",
+                    "--package=Module2_FunctionBasics_and_after"
+                ]
+            },
+            "args": []
+        },
+        {
+            "name": "Debug unit tests in executable 'Module2_FunctionBasics_and_after'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "test",
+                    "--bin=Module2_FunctionBasics_and_after",
+                    "--package=Module2_FunctionBasics_and_after"
+                ]
+            }
+        },
+        {
+            "name": "Debug executable 'Module3_UsingStructsTypesAndEnums'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=Module3_UsingStructsTypesAndEnums",
+                    "--package=Module3_UsingStructsTypesAndEnums"
+                ]
+            },
+            "args": []
+        },
+        {
+            "name": "Debug unit tests in executable 'Module3_UsingStructsTypesAndEnums'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "test",
+                    "--bin=Module3_UsingStructsTypesAndEnums",
+                    "--package=Module3_UsingStructsTypesAndEnums"
+                ]
+            }
+        },
+        {
+            "name": "Debug executable 'Module4_ApplyingRust'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=Module4_ApplyingRust",
+                    "--package=Module4_ApplyingRust"
+                ]
+            },
+            "args": []
+        },
+        {
+            "name": "Debug unit tests in executable 'Module4_ApplyingRust'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "test",
+                    "--bin=Module4_ApplyingRust",
+                    "--package=Module4_ApplyingRust"
+                ]
+            }
+        },
+        {
+            "name": "Debug unit tests in library 'my_library'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "test",
+                    "--package=my_library"
+                ]
+            }
+        },
+        {
+            "name": "Debug executable 'my_app'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=my_app",
+                    "--package=my_app"
+                ]
+            },
+            "args": []
+        },
+        {
+            "name": "Debug unit tests in executable 'my_app'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "test",
+                    "--bin=my_app",
+                    "--package=my_app"
+                ]
+            }
+        },
+        {
+            "name": "Debug unit tests in library 'CLI_UTILS'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "test",
+                    "--package=CLI-UTILS"
+                ]
+            }
+        },
+        {
+            "name": "Debug executable 'rust-fundamentals'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=rust-fundamentals",
+                    "--package=rust-fundamentals"
+                ]
+            },
+            "args": []
+        },
+        {
+            "name": "Debug unit tests in executable 'rust-fundamentals'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "test",
+                    "--bin=rust-fundamentals",
+                    "--package=rust-fundamentals"
+                ]
+            }
+        }
+    ]
+}

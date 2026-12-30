@@ -6,4 +6,11 @@ edition = "2024"
 [dependencies]
 
 [workspace]
-members = ["Module2_FunctionBasics_and_after", "Module3_UsingStructsTypesAndEnums", "Module3_UsingStructsTypesAndEnums"]
+members = [
+    "Module2_FunctionBasics_and_after",
+    "Module3_UsingStructsTypesAndEnums",
+    "Module4_ApplyingRust",
+    "Module4_ApplyingRust/1.PracticeInternalLab_CreateALibraryWithCargo/my_library",
+    "Module4_ApplyingRust/1.PracticeInternalLab_CreateALibraryWithCargo/my_app",
+    "Module4_ApplyingRust/CLI-UTILS",
+]

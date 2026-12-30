@@ -3,11 +3,33 @@
 version = 4
 
 [[package]]
+name = "CLI-UTILS"
+version = "0.1.1"
+
+[[package]]
 name = "Module2_FunctionBasics_and_after"
 version = "0.1.0"
 
 [[package]]
 name = "Module3_UsingStructsTypesAndEnums"
+version = "0.1.0"
+
+[[package]]
+name = "Module4_ApplyingRust"
+version = "0.1.0"
+dependencies = [
+ "my_library",
+]
+
+[[package]]
+name = "my_app"
+version = "0.1.0"
+dependencies = [
+ "my_library",
+]
+
+[[package]]
+name = "my_library"
 version = "0.1.0"
 
 [[package]]
