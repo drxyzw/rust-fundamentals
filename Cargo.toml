@@ -13,4 +13,5 @@ members = [
     "Module4_ApplyingRust/1.PracticeInternalLab_CreateALibraryWithCargo/my_library",
     "Module4_ApplyingRust/1.PracticeInternalLab_CreateALibraryWithCargo/my_app",
     "Module4_ApplyingRust/CLI-UTILS",
+    "Module4_ApplyingRust/resplit",
 ]

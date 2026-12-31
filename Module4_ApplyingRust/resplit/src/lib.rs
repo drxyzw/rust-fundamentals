@@ -6,28 +6,28 @@ use clap::Parser;
 #[command(version = "0.0.1")]
 #[command(author = "Alfred Deza")]
 #[command(about = "Split strings by one or more delimiters and return a field, like cut.")]
-pub struct CLI {
+pub struct Cli {
     #[arg(short('f'))]
     field: usize,
     #[arg(short('d'))]
     delimiter: String,
-    #[arg(llong)]
+    #[arg(long)]
     debug: bool,
 }
 
 pub fn read_stdin() -> String {
     let stdin = std::io::stdin();
-    let mut reader = BufReader::new(stdin.lock);
+    let mut reader = BufReader::new(stdin.lock());
     let mut line = String::new();
-    reader.read_line(&mut line),expect("Failed to read input line");
-    line.trim().to_string();
+    reader.read_line(&mut line).expect("Failed to read input line");
+    line.trim().to_string()
 }
 
 pub fn split(s: String, cli: &Cli) -> String {
     let parts: Vec<&str> = s.split(&cli.delimiter).collect();
-    if cil.debug {
+    if cli.debug {
         println!("Parts: {:?}", parts);
-        println!("Indexes available starting at 0: {}", parts.lren());
+        println!("Indexes available starting at 0: {}", parts.len());
     }
     parts.get(cli.field).unwrap_or(&"").to_string()
 }
